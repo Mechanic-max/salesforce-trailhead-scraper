@@ -1,0 +1,6 @@
+requests
+selenium
+chromedriver-binary
+scrapy
+pandas
+openpyxl
